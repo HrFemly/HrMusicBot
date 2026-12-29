@@ -2,14 +2,14 @@ from pyrogram import filters
 from pyrogram.types import InlineKeyboardMarkup, Message
 
 import config
-from EsproMusic import YouTube, app
-from EsproMusic.core.call import Ritik
-from EsproMusic.misc import db
-from EsproMusic.utils.database import get_loop
-from EsproMusic.utils.decorators import AdminRightsCheck
-from EsproMusic.utils.inline import close_markup, stream_markup
-from EsproMusic.utils.stream.autoclear import auto_clean
-from EsproMusic.utils.thumbnails import get_thumb
+from HrMusicBot import YouTube, app
+from HrMusicBot.core.call import Ritik
+from HrMusicBot.misc import db
+from HrMusicBot.utils.database import get_loop
+from HrMusicBot.utils.decorators import AdminRightsCheck
+from HrMusicBot.utils.inline import close_markup, stream_markup
+from HrMusicBot.utils.stream.autoclear import auto_clean
+from HrMusicBot.utils.thumbnails import get_thumb
 from config import BANNED_USERS
 
 

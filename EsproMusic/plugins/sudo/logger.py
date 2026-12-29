@@ -1,9 +1,9 @@
 from pyrogram import filters
 
-from EsproMusic import app
-from EsproMusic.misc import SUDOERS
-from EsproMusic.utils.database import add_off, add_on
-from EsproMusic.utils.decorators.language import language
+from HrMusicBot import app
+from HrMusicBot.misc import SUDOERS
+from HrMusicBot.utils.database import add_off, add_on
+from HrMusicBot.utils.decorators.language import language
 
 
 @app.on_message(filters.command(["logger"]) & SUDOERS)

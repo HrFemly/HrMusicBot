@@ -1,8 +1,8 @@
-from EsproMusic.core.bot import Ritik
-from EsproMusic.core.dir import dirr
-from EsproMusic.core.git import git
-from EsproMusic.core.userbot import Userbot
-from EsproMusic.misc import dbb, heroku
+from HrMusicBot.core.bot import Ritik
+from HrMusicBot.core.dir import dirr
+from HrMusicBot.core.git import git
+from HrMusicBot.core.userbot import Userbot
+from HrMusicBot.misc import dbb, heroku
 
 from .logging import LOGGER
 

@@ -4,17 +4,17 @@ from pyrogram import filters
 from pyrogram.enums import ChatMembersFilter
 from pyrogram.errors import FloodWait
 
-from EsproMusic import app
-from EsproMusic.misc import SUDOERS
-from EsproMusic.utils.database import (
+from HrMusicBot import app
+from HrMusicBot.misc import SUDOERS
+from HrMusicBot.utils.database import (
     get_active_chats,
     get_authuser_names,
     get_client,
     get_served_chats,
     get_served_users,
 )
-from EsproMusic.utils.decorators.language import language
-from EsproMusic.utils.formatters import alpha_to_int
+from HrMusicBot.utils.decorators.language import language
+from HrMusicBot.utils.formatters import alpha_to_int
 from config import adminlist
 
 
@@ -118,7 +118,7 @@ async def braodcast_message(client, message, _):
     if "-assistant" in message.text:
         aw = await message.reply_text(_["broad_5"])
         text = _["broad_6"]
-        from EsproMusic.core.userbot import assistants
+        from HrMusicBot.core.userbot import assistants
 
         for num in assistants:
             sent = 0

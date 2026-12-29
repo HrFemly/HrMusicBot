@@ -1,5 +1,5 @@
-from EsproMusic import app
-from EsproMusic.utils.database import get_cmode
+from HrMusicBot import app
+from HrMusicBot.utils.database import get_cmode
 
 
 async def get_channeplayCB(_, command, CallbackQuery):

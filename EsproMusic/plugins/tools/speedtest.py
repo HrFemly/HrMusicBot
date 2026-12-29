@@ -4,9 +4,9 @@ import speedtest
 from pyrogram import filters
 from pyrogram.types import Message
 
-from EsproMusic import app
-from EsproMusic.misc import SUDOERS
-from EsproMusic.utils.decorators.language import language
+from HrMusicBot import app
+from HrMusicBot.misc import SUDOERS
+from HrMusicBot.utils.decorators.language import language
 
 
 def testspeed(m, _):

@@ -1,13 +1,13 @@
 from pyrogram import filters
 from pyrogram.types import Message
 
-from EsproMusic import app
-from EsproMusic.core.call import Ritik
-from EsproMusic.misc import SUDOERS, db
-from EsproMusic.utils import AdminRightsCheck
-from EsproMusic.utils.database import is_active_chat, is_nonadmin_chat
-from EsproMusic.utils.decorators.language import languageCB
-from EsproMusic.utils.inline import close_markup, speed_markup
+from HrMusicBot import app
+from HrMusicBot.core.call import Ritik
+from HrMusicBot.misc import SUDOERS, db
+from HrMusicBot.utils import AdminRightsCheck
+from HrMusicBot.utils.database import is_active_chat, is_nonadmin_chat
+from HrMusicBot.utils.decorators.language import languageCB
+from HrMusicBot.utils.inline import close_markup, speed_markup
 from config import BANNED_USERS, adminlist
 
 checker = []

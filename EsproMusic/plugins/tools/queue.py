@@ -6,12 +6,12 @@ from pyrogram.errors import FloodWait
 from pyrogram.types import CallbackQuery, InputMediaPhoto, Message
 
 import config
-from EsproMusic import app
-from EsproMusic.misc import db
-from EsproMusic.utils import RitikBin, get_channeplayCB, seconds_to_min
-from EsproMusic.utils.database import get_cmode, is_active_chat, is_Music_playing
-from EsproMusic.utils.decorators.language import language, languageCB
-from EsproMusic.utils.inline import queue_back_markup, queue_markup
+from HrMusicBot import app
+from HrMusicBot.misc import db
+from HrMusicBot.utils import RitikBin, get_channeplayCB, seconds_to_min
+from HrMusicBot.utils.database import get_cmode, is_active_chat, is_Music_playing
+from HrMusicBot.utils.decorators.language import language, languageCB
+from HrMusicBot.utils.inline import queue_back_markup, queue_markup
 from config import BANNED_USERS
 
 basic = {}

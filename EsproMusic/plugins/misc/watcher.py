@@ -1,8 +1,8 @@
 from pyrogram import filters
 from pyrogram.types import Message
 
-from EsproMusic import app
-from EsproMusic.core.call import Ritik
+from HrMusicBot import app
+from HrMusicBot.core.call import Ritik
 
 welcome = 20
 close = 30

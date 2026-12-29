@@ -1,7 +1,7 @@
 import asyncio
 
-from EsproMusic.misc import db
-from EsproMusic.utils.database import get_active_chats, is_Music_playing
+from HrMusicBot.misc import db
+from HrMusicBot.utils.database import get_active_chats, is_Music_playing
 
 
 async def timer():

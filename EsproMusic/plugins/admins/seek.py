@@ -1,11 +1,11 @@
 from pyrogram import filters
 from pyrogram.types import Message
 
-from EsproMusic import YouTube, app
-from EsproMusic.core.call import Ritik
-from EsproMusic.misc import db
-from EsproMusic.utils import AdminRightsCheck, seconds_to_min
-from EsproMusic.utils.inline import close_markup
+from HrMusicBot import YouTube, app
+from HrMusicBot.core.call import Ritik
+from HrMusicBot.misc import db
+from HrMusicBot.utils import AdminRightsCheck, seconds_to_min
+from HrMusicBot.utils.inline import close_markup
 from config import BANNED_USERS
 
 

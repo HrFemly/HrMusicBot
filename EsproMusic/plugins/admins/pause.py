@@ -1,11 +1,11 @@
 from pyrogram import filters
 from pyrogram.types import Message
 
-from EsproMusic import app
-from EsproMusic.core.call import Ritik
-from EsproMusic.utils.database import is_Music_playing, Music_off
-from EsproMusic.utils.decorators import AdminRightsCheck
-from EsproMusic.utils.inline import close_markup
+from HrMusicBot import app
+from HrMusicBot.core.call import Ritik
+from HrMusicBot.utils.database import is_Music_playing, Music_off
+from HrMusicBot.utils.decorators import AdminRightsCheck
+from HrMusicBot.utils.inline import close_markup
 from config import BANNED_USERS
 
 

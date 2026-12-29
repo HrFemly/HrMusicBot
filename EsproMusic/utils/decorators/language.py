@@ -1,9 +1,9 @@
 from strings import get_string
 
-from EsproMusic import app
-from EsproMusic.misc import SUDOERS
+from HrMusicBot import app
+from HrMusicBot.misc import SUDOERS
 from config import SUPPORT_CHAT
-from EsproMusic.utils.database import get_lang, is_maintenance
+from HrMusicBot.utils.database import get_lang, is_maintenance
 
 
 def language(mystic):

@@ -1,7 +1,7 @@
 from os import path
 
 
-from EsproMusic.utils.formatters import seconds_to_min
+from HrMusicBot.utils.formatters import seconds_to_min
 
 
 class SoundAPI:

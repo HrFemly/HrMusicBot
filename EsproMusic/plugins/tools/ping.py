@@ -3,11 +3,11 @@ from datetime import datetime
 from pyrogram import filters
 from pyrogram.types import Message
 
-from EsproMusic import app
-from EsproMusic.core.call import Ritik
-from EsproMusic.utils import bot_sys_stats
-from EsproMusic.utils.decorators.language import language
-from EsproMusic.utils.inline import supp_markup
+from HrMusicBot import app
+from HrMusicBot.core.call import Ritik
+from HrMusicBot.utils import bot_sys_stats
+from HrMusicBot.utils.decorators.language import language
+from HrMusicBot.utils.inline import supp_markup
 from config import BANNED_USERS, PING_IMG_URL
 
 
